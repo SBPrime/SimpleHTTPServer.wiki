@@ -25,13 +25,11 @@ This is the main API interface. Use it to gain access to the external server add
     public interface IApi {
         /**
          * The instance of the http server
-         * @return 
          */
         public IHttpServer getServer();
         
         /**
          * The server external address
-         * @return 
          */
         public String getExternalAddress();
     }
@@ -42,34 +40,26 @@ This interface allows you to control the http server. You can use it to start/st
     public interface IHttpServer {
         /**
          * Start the server
-         * @param port
-         * @return 
          */
         boolean startServer(int port);
     
         /**
          * Restart the server
-         * @param port
-         * @return 
          */
         boolean restart(int port);
     
         /**
          * Stop the server
-         * @return 
          */
         boolean stopServer();
           
         /**
          * Register a context service
-         * @param service
-         * @param context 
          */
         void registerService(String context, IService service);
     
         /**
          * Unregister a context service
-         * @param context
          */
         void unregisterService(String context);
     }
