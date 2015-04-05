@@ -10,6 +10,15 @@ This plugin provides a simple API that allows you to create your own web service
 * Supports headers (including content type)
 * All data transfer is done using HTTP protocol (no HTTPS support at the moment)
 
+##Donate
+Although this plugin is free to download and to use I would appreciate any support you could show, specially if you make money thanks to my plugin :D
+
+**Programmer:** "an organism that turns caffeine and pizza into software". 
+
+If you like you can buy me a pizza ;)
+
+[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?business=SB_Prime%40poczta.onet.pl&cmd=_donations&lc=US&item_name=SimpleHTTPServer&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&rm=1&no_shipping=1&currency_code=USD)
+
 ## The API
 ### SimpleHTTPServerMain class
 This is the main plugin class. You can get the instance of this class using the static **getInstance()** (Or any other method that you prefer).
@@ -160,10 +169,3 @@ This class contains list of most commonly used HTTP status codes.
     externalAddress: http://my.epic.host.com:8080/
     #Register the default context ("/")
     registerDefault: true
-
-##Donate
-**Programmer:** "an organism that turns caffeine and pizza into software". 
-
-If you like you can buy me a pizza ;)
-
-[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?business=SB_Prime%40poczta.onet.pl&cmd=_donations&lc=US&item_name=SimpleHTTPServer&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&rm=1&no_shipping=1&currency_code=USD)
